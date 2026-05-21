@@ -1,0 +1,5 @@
+.env
+data/
+.claude/
+.venv/
+.DS_Store
